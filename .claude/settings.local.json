@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(findstr:*)",
+      "Read(//d/**)",
+      "mcp__upstash-context-7-mcp__resolve-library-id",
+      "mcp__upstash-context-7-mcp__get-library-docs",
+      "WebSearch",
+      "Bash(cat:*)",
+      "Bash(cp:*)",
+      "Bash(taskkill:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

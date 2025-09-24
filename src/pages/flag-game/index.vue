@@ -9,7 +9,7 @@
         </view>
         <view class="info-item">
           <text class="info-label">题目</text>
-          <text class="info-value">{{ currentQuestion + 1 }}/{{ totalQuestions }}</text>
+          <text class="info-value">{{ currentQuestion }}/{{ totalQuestions }}</text>
         </view>
         <view class="info-item">
           <text class="info-label">错误</text>
@@ -229,9 +229,7 @@ onMounted(() => {
 
   // 如果有参数，直接开始游戏
   if (options.mode && options.region) {
-    setTimeout(() => {
-      startGame()
-    }, 500)
+    startGame()
   }
 })
 
@@ -341,6 +339,7 @@ const selectAnswer = (index: number) => {
   if (index === correctAnswer.value) {
     score.value += 10
     correctCount.value++
+    currentQuestion.value++
     showToast('正确！', 'success')
   } else {
     wrongCount.value++
@@ -351,7 +350,6 @@ const selectAnswer = (index: number) => {
     if (wrongCount.value >= 3) {
       endGame()
     } else {
-      currentQuestion.value++
       loadNextQuestion()
     }
   }, 2000)
@@ -366,6 +364,7 @@ const selectFlagAnswer = (index: number) => {
   if (index === correctAnswer.value) {
     score.value += 10
     correctCount.value++
+    currentQuestion.value++
     showToast('正确！', 'success')
   } else {
     wrongCount.value++
@@ -376,7 +375,6 @@ const selectFlagAnswer = (index: number) => {
     if (wrongCount.value >= 3) {
       endGame()
     } else {
-      currentQuestion.value++
       loadNextQuestion()
     }
   }, 2000)
@@ -418,7 +416,7 @@ const restartGame = () => {
 }
 
 const backToHome = () => {
-  uni.redirectTo({
+  uni.switchTab({
     url: '/pages/index/index'
   })
 }

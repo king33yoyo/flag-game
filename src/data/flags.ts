@@ -62,19 +62,7 @@ export const flagsData: FlagData[] = [
   { id: 'kg', name: '吉尔吉斯斯坦', englishName: 'Kyrgyzstan', continent: '亚洲', capital: '比什凯克', population: '650万', area: '19.9万平方公里', language: '吉尔吉斯语', currency: '索姆', filename: 'kg.png' },
   { id: 'bn', name: '文莱', englishName: 'Brunei', continent: '亚洲', capital: '斯里巴加湾市', population: '44万', area: '5765平方公里', language: '马来语', currency: '文莱元', filename: 'bn.png' },
   { id: 'tl', name: '东帝汶', englishName: 'Timor-Leste', continent: '亚洲', capital: '帝力', population: '130万', area: '1.49万平方公里', language: '德顿语、葡萄牙语', currency: '美元', filename: 'tl.png' },
-  { id: 'am', name: '亚美尼亚', englishName: 'Armenia', continent: '亚洲', capital: '埃里温', population: '300万', area: '2.97万平方公里', language: '亚美尼亚语', currency: '德拉姆', filename: 'am.png' },
-  { id: 'az', name: '阿塞拜疆', englishName: 'Azerbaijan', continent: '亚洲', capital: '巴库', population: '1000万', area: '8.66万平方公里', language: '阿塞拜疆语', currency: '马纳特', filename: 'az.png' },
-  { id: 'bh', name: '巴林', englishName: 'Bahrain', continent: '亚洲', capital: '麦纳麦', population: '140万', area: '765平方公里', language: '阿拉伯语', currency: '第纳尔', filename: 'bh.png' },
-  { id: 'cy', name: '塞浦路斯', englishName: 'Cyprus', continent: '亚洲', capital: '尼科西亚', population: '120万', area: '9251平方公里', language: '希腊语、土耳其语', currency: '欧元', filename: 'cy.png' },
-  { id: 'ge', name: '格鲁吉亚', englishName: 'Georgia', continent: '亚洲', capital: '第比利斯', population: '370万', area: '6.97万平方公里', language: '格鲁吉亚语', currency: '拉里', filename: 'ge.png' },
-  { id: 'il', name: '以色列', englishName: 'Israel', continent: '亚洲', capital: '特拉维夫', population: '940万', area: '2.57万平方公里', language: '希伯来语、阿拉伯语', currency: '新谢克尔', filename: 'il.png' },
-  { id: 'jo', name: '约旦', englishName: 'Jordan', continent: '亚洲', capital: '安曼', population: '1000万', area: '8.9万平方公里', language: '阿拉伯语', currency: '第纳尔', filename: 'jo.png' },
-  { id: 'lb', name: '黎巴嫩', englishName: 'Lebanon', continent: '亚洲', capital: '贝鲁特', population: '680万', area: '1.04万平方公里', language: '阿拉伯语', currency: '黎巴嫩镑', filename: 'lb.png' },
-  { id: 'om', name: '阿曼', englishName: 'Oman', continent: '亚洲', capital: '马斯喀特', population: '460万', area: '30.9万平方公里', language: '阿拉伯语', currency: '阿曼里亚尔', filename: 'om.png' },
-  { id: 'qa', name: '卡塔尔', englishName: 'Qatar', continent: '亚洲', capital: '多哈', population: '280万', area: '1.15万平方公里', language: '阿拉伯语', currency: '卡塔尔里亚尔', filename: 'qa.png' },
-  { id: 'sy', name: '叙利亚', englishName: 'Syria', continent: '亚洲', capital: '大马士革', population: '2100万', area: '18.5万平方公里', language: '阿拉伯语', currency: '叙利亚镑', filename: 'sy.png' },
-  { id: 'ye', name: '也门', englishName: 'Yemen', continent: '亚洲', capital: '萨那', population: '3000万', area: '52.8万平方公里', language: '阿拉伯语', currency: '也门里亚尔', filename: 'ye.png' },
-
+  
   // 欧洲国家
   { id: 'ru', name: '俄罗斯', englishName: 'Russia', continent: '欧洲/亚洲', capital: '莫斯科', population: '1.46亿', area: '1707万平方公里', language: '俄语', currency: '卢布', filename: 'ru.png' },
   { id: 'gb', name: '英国', englishName: 'United Kingdom', continent: '欧洲', capital: '伦敦', population: '6700万', area: '24.4万平方公里', language: '英语', currency: '英镑', filename: 'gb.png' },

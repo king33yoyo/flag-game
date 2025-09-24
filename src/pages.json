@@ -36,11 +36,20 @@
     "backgroundColor": "#F8F8F8"
   },
   "tabBar": {
-    "color": "#ffffff",
-    "selectedColor": "#ffffff",
+    "color": "#7A7E83",
+    "selectedColor": "#3cc51f",
     "backgroundColor": "#ffffff",
-    "borderStyle": "white",
-    "list": []
+    "borderStyle": "black",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "text": "游戏"
+      },
+      {
+        "pagePath": "pages/about/index",
+        "text": "关于"
+      }
+    ]
   },
   "easycom": {
     "^uni-(.*)": "@/components/uni-$1.vue"

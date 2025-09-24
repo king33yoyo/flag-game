@@ -5,7 +5,7 @@
         <text class="logo-text">U</text>
       </view>
       <text class="about-title">关于uniapp脚手架</text>
-      <text class="about-version">Version 1.0.0</text>
+      <text class="about-version">Version 1.0.1</text>
     </view>
 
     <view class="about-content">

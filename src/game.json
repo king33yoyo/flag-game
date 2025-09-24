@@ -1,0 +1,19 @@
+{
+  "deviceOrientation": "portrait",
+  "networkTimeout": {
+    "request": 10000,
+    "connectSocket": 10000,
+    "uploadFile": 10000,
+    "downloadFile": 10000
+  },
+  "subpackages": [],
+  "navigateToMiniProgramAppIdList": [],
+  "permission": {},
+  "workers": "workers",
+  "showStatusBar": false,
+  "displayMode": "adaptive",
+  "resizable": true,
+  "parallelPreloadSubpackages": [],
+  "openDataContext": "openDataContext",
+  "officialPrivacyAuthorizationShowingGap": 10
+}
