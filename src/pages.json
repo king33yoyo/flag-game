@@ -42,10 +42,14 @@
     "backgroundColor": "#F8F8F8"
   },
   "tabBar": {
-    "color": "#7A7E83",
-    "selectedColor": "#3cc51f",
-    "backgroundColor": "#ffffff",
+    "color": "#FFFFFF",
+    "selectedColor": "#FFFFFF",
+    "backgroundColor": "#764ba2",
     "borderStyle": "black",
+    "h5": {
+      "height": "50px",
+      "fontSize": "15px"
+    },
     "list": [
       {
         "pagePath": "pages/index/index",

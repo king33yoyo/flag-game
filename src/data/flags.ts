@@ -195,9 +195,7 @@ export const flagsData: FlagData[] = [
   { id: 167, name: '瑙鲁', englishName: 'Nauru', continent: '大洋洲', capital: '亚伦', population: 1, area: 21, language: '英语、瑙鲁语', currency: '澳大利亚元', filename: 'nr.png' },
   { id: 168, name: '帕劳', englishName: 'Palau', continent: '大洋洲', capital: '恩吉鲁穆德', population: 2, area: 459, language: '英语、帕劳语', currency: '美元', filename: 'pw.png' },
   { id: 169, name: '密克罗尼西亚', englishName: 'Federated States of Micronesia', continent: '大洋洲', capital: '帕利基尔', population: 11, area: 702, language: '英语', currency: '美元', filename: 'fm.png' },
-  { id: 170, name: '马绍尔群岛', englishName: 'Marshall Islands', continent: '大洋洲', capital: '马朱罗', population: 4, area: 181, language: '英语、马绍尔语', currency: '美元', filename: 'mh.png' },
-  { id: 171, name: '北马里亚纳群岛', englishName: 'Northern Mariana Islands', continent: '大洋洲', capital: '塞班岛', population: 6, area: 464, language: '英语、查莫罗语', currency: '美元', filename: 'mp.png' },
-  { id: 172, name: '关岛', englishName: 'Guam', continent: '大洋洲', capital: '阿加尼亚', population: 17, area: 544, language: '英语、查莫罗语', currency: '美元', filename: 'gu.png' }
+  { id: 170, name: '马绍尔群岛', englishName: 'Marshall Islands', continent: '大洋洲', capital: '马朱罗', population: 4, area: 181, language: '英语、马绍尔语', currency: '美元', filename: 'mh.png' }
 ]
 
 /**
