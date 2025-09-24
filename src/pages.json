@@ -19,7 +19,13 @@
     {
       "path": "pages/about/index",
       "style": {
-        "navigationBarTitleText": "关于"
+        "navigationBarTitleText": "国旗库"
+      }
+    },
+    {
+      "path": "pages/flag-detail/index",
+      "style": {
+        "navigationBarTitleText": "国家详情"
       }
     },
     {
@@ -43,11 +49,11 @@
     "list": [
       {
         "pagePath": "pages/index/index",
-        "text": "游戏"
+        "text": "国旗问答"
       },
       {
         "pagePath": "pages/about/index",
-        "text": "关于"
+        "text": "国旗库"
       }
     ]
   },
