@@ -1,0 +1,67 @@
+# 依赖目录
+node_modules/
+dist/
+build/
+unpackage/
+
+# 日志文件
+*.log
+logs/
+
+# 环境变量
+.env.local
+.env.*.local
+
+# 编辑器配置
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 操作系统文件
+.DS_Store
+Thumbs.db
+
+# 临时文件
+*.tmp
+*.temp
+
+# 缓存文件
+.cache/
+.cache-loader/
+
+# 运行时文件
+*.tsbuildinfo
+
+# HBuilderX 项目文件
+.hbuilderx/
+
+# 微信小程序编译目录
+unpackage/dist/dev/mp-weixin
+unpackage/dist/build/mp-weixin
+
+# 支付宝小程序编译目录
+unpackage/dist/dev/mp-alipay
+unpackage/dist/build/mp-alipay
+
+# 百度小程序编译目录
+unpackage/dist/dev/mp-baidu
+unpackage/dist/build/mp-baidu
+
+# App 编译目录
+unpackage/dist/dev/app-plus
+unpackage/dist/build/app-plus
+
+# H5 编译目录
+unpackage/dist/dev/h5
+unpackage/dist/build/h5
+
+# 其他平台编译目录
+unpackage/dist/dev/mp-toutiao
+unpackage/dist/build/mp-toutiao
+unpackage/dist/dev/mp-lark
+unpackage/dist/build/mp-lark
+unpackage/dist/dev/mp-qq
+unpackage/dist/build/mp-qq
+unpackage/dist/dev/mp-kuaishou
+unpackage/dist/build/mp-kuaishou

@@ -1,0 +1,55 @@
+{
+  "name": "flag-quiz-game",
+  "version": "1.0.0",
+  "description": "一款基于uniapp的国旗问答游戏，支持多平台运行",
+  "main": "src/main.js",
+  "scripts": {
+    "dev:h5": "uni",
+    "dev:mp": "uni -p mp-weixin",
+    "dev:app": "uni -p app",
+    "build:h5": "uni build",
+    "build:mp": "uni build -p mp-weixin",
+    "build:app": "uni build -p app",
+    "type-check": "vue-tsc --noEmit",
+    "lint": "eslint . --ext .vue,.js,.jsx,.cjs,.mjs,.ts,.tsx,.cts,.mts --fix --ignore-path .gitignore"
+  },
+  "dependencies": {
+    "@dcloudio/uni-app": "3.0.0-alpha-4080120250919001",
+    "@dcloudio/uni-app-plus": "3.0.0-alpha-4080120250919001",
+    "@dcloudio/uni-components": "3.0.0-alpha-4080120250919001",
+    "@dcloudio/uni-h5": "3.0.0-alpha-4080120250919001",
+    "@dcloudio/uni-mp-alipay": "3.0.0-alpha-4080120250919001",
+    "@dcloudio/uni-mp-baidu": "3.0.0-alpha-4080120250919001",
+    "@dcloudio/uni-mp-kuaishou": "3.0.0-alpha-4080120250919001",
+    "@dcloudio/uni-mp-lark": "3.0.0-alpha-4080120250919001",
+    "@dcloudio/uni-mp-qq": "3.0.0-alpha-4080120250919001",
+    "@dcloudio/uni-mp-toutiao": "3.0.0-alpha-4080120250919001",
+    "@dcloudio/uni-mp-weixin": "3.0.0-alpha-4080120250919001",
+    "@dcloudio/uni-quickapp-webview": "3.0.0-alpha-4080120250919001",
+    "@tsconfig/node18": "^18.2.4",
+    "vue": "^3.3.4"
+  },
+  "devDependencies": {
+    "@dcloudio/types": "3.4.19",
+    "@dcloudio/uni-cli-shared": "3.0.0-alpha-4080120250919001",
+    "@dcloudio/vite-plugin-uni": "3.0.0-alpha-4080120250919001",
+    "@typescript-eslint/eslint-plugin": "^6.0.0",
+    "@typescript-eslint/parser": "^6.0.0",
+    "@vue/eslint-config-typescript": "^11.0.0",
+    "@vue/runtime-core": "^3.3.4",
+    "@vue/tsconfig": "^0.4.0",
+    "eslint": "^8.45.0",
+    "eslint-plugin-vue": "^9.15.1",
+    "typescript": "^5.0.2",
+    "vite": "^4.4.6",
+    "vue-tsc": "^1.8.5"
+  },
+  "keywords": [
+    "uniapp",
+    "vue3",
+    "typescript",
+    "scaffold"
+  ],
+  "author": "",
+  "license": "MIT"
+}
